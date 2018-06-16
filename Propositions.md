@@ -75,6 +75,7 @@ Exercices
 - L'attribut `description` des exercices est à supprimer : il fait doublon avec la docstring. Pyromaths devrait prendre comme description la première ligne de la docstring, si elle existe.
 - Un attribut (par exemple `hidden=True` définit si l'exercice est en production ou non, pour les classes abstraites, les exercices en cours d'écriture, etc.).
 - Remplacer l'attribut `niveau` par une liste de tags, qui mélangent le niveau et le thème (par exemple ``tags = ["première S", "fonctions", "analyse", dérivée", "variations"]``). Cela permet d'avoir des exercices qui appartiennent à plusieurs niveau (un exercice difficile d'une classe peut être un exercice facile du niveau suivant), et de trier les exercices par thèmes.
+- Les méthodes `tex_statement` et `tex_answer` peuvent renvoyer des chaînes plutôt que des listes.
 
 LaTeX
 =====
